@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+int main() {
+    float c,f;
+    printf(" the temp in celcius is ");
+    scanf("%f",&c);
+
+      f=(c*9/5)+32;
+     printf("%.1f",f );
+     return 0;
+}
